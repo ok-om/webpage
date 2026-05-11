@@ -1,0 +1,132 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  width: 100%;
+  color: #ffeedf;
+  font-size: clamp(1rem, 2vw, 3rem);
+}
+nav{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0.5rem 4rem 0.5rem 3rem;
+    background-color: #364531;
+}
+.right{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+}
+.links{
+    display: none;
+}
+.links a{
+    font-size: 0.8rem;
+    text-decoration: none;
+    color: #c0c7cc;
+}
+.logo{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+.circle{
+   display: none;
+}
+.line{
+    width: 0%;
+    height: 0.8px;
+    background-color: white;
+    transition: all ease-in 0.5s;
+}
+.link:hover .line{
+    width: 100%;
+}
+main{
+    width: 100%;
+    color: black;
+}
+.section1{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 1rem 2rem;
+}
+.top{
+         display: flex;
+         flex-direction: column;
+    align-items: center;
+    gap: 0.8rem;
+        width: 100%;
+}
+.top h1{
+    font-weight: 400;
+    font-size: 2rem;
+}
+.top > p{
+    font-size: 0.8rem;
+}
+.circle2{
+    font-size: 0.7rem;
+    color: rgb(255, 255, 255);
+    background-color: #364531;
+    padding: 0.5rem 1.2rem;
+    border-radius: 1rem;
+    cursor: pointer;
+    transition: all ease 0.1s;
+}
+.circle2:hover {
+    border: 1px solid black;
+    color: black;
+    background-color: transparent;
+}
+.bottom{
+    margin-top: 0.5rem;
+    width: 100%;
+}
+.bottom img{
+    width: 100%;
+    min-height: 200px;
+    object-fit: cover;
+    object-position: 80%;
+}
+.sectionintercepter{
+    color: whitesmoke;
+    text-align: center;
+    width: 100%;
+    background-color:  #364531;
+    padding: 1rem;
+}
+
+
+@media (min-width:769px){
+   .links{
+    display: flex;
+    gap: 1rem;
+}
+.circle{
+    display: block;
+    font-size: 0.7rem;
+    color: rgb(42, 41, 39);
+    background-color: azure;
+    padding: 0.2rem 0.5rem;
+    border-radius: 1rem;
+}
+.bar{
+display: none;
+}
+.section1{
+    padding: 1rem 5rem;
+}
+.bottom img{
+    width: 100%;
+    object-fit: cover;
+}
+}
